@@ -1,0 +1,137 @@
+:root {
+  --red: #a51f24;
+  --red-dark: #82191d;
+  --ink: #271f1e;
+  --muted: #766b66;
+  --paper: #fbf9f5;
+  --line: #e6dfd8;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--ink); background: var(--paper); font-family: Arial, Helvetica, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+.container { width: min(1200px, calc(100% - 80px)); margin: 0 auto; }
+
+.site-header { background: #fff; border-bottom: 1px solid #eee8e2; }
+.header-inner { min-height: 84px; display: flex; align-items: center; gap: 48px; }
+.brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; flex-shrink: 0; }
+.brand-mark { width: 43px; height: 43px; color: var(--red); }
+.brand-mark svg { display: block; width: 100%; height: 100%; }
+.brand-name { font-family: Georgia, serif; font-weight: bold; font-size: 15px; letter-spacing: .03em; line-height: 1.15; }
+.brand-name span { display: block; font-family: Arial, sans-serif; font-size: 8px; letter-spacing: .19em; margin-top: 5px; }
+nav { display: flex; align-items: center; justify-content: center; gap: 36px; flex: 1; }
+nav a { font-size: 12px; font-weight: bold; text-decoration: none; }
+nav a:hover, .text-link:hover, .back-top:hover { color: var(--red); }
+.header-location { color: var(--red); font-size: 9px; font-weight: bold; letter-spacing: .14em; white-space: nowrap; }
+.header-location span { font-size: 8px; margin-right: 6px; }
+
+.hero { background: #f9f6f1; padding: 58px 0 62px; }
+.hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.hero-copy { padding: 12px 0 0; }
+.eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 25px; color: var(--red); font-size: 10px; font-weight: bold; letter-spacing: .16em; }
+.eyebrow-line { display: inline-block; width: 25px; height: 2px; background: currentColor; flex-shrink: 0; }
+h1, h2, h3, h4, p { margin-top: 0; }
+h1, h2, h3, h4 { font-family: Georgia, 'Times New Roman', serif; }
+h1 { margin-bottom: 24px; font-size: clamp(48px, 5.3vw, 75px); line-height: 1.02; letter-spacing: -.055em; font-weight: normal; }
+h1 em, .announcement-section h2 em { color: var(--red); font-weight: normal; }
+.hero-description { max-width: 390px; color: var(--muted); font-size: 15px; line-height: 1.8; }
+.hero-actions { display: flex; align-items: center; gap: 28px; margin-top: 32px; }
+.button { display: inline-flex; align-items: center; gap: 25px; padding: 18px 20px; font-size: 10px; font-weight: bold; letter-spacing: .11em; text-decoration: none; }
+.button-primary { background: var(--red); color: #fff; }
+.button-primary:hover { background: var(--red-dark); }
+.button span { font-size: 15px; line-height: 0; }
+.text-link { font-size: 12px; font-weight: bold; text-decoration: none; }
+.text-link span { margin-left: 8px; }
+.hero-note { display: flex; align-items: center; gap: 10px; margin-top: 70px; color: #8c817a; font-size: 9px; font-weight: bold; letter-spacing: .12em; }
+.baseball-icon { color: var(--red); font-size: 20px; }
+.note-divider { width: 20px; height: 1px; background: #c9bfb7; }
+.hero-image-wrap { position: relative; min-width: 0; background: #a42a2b; }
+.hero-image { width: 100%; aspect-ratio: 1.09; display: block; object-fit: cover; }
+.image-label { position: absolute; bottom: 24px; left: 26px; color: #fff; font-size: 10px; letter-spacing: .13em; line-height: 1.5; }
+.image-label span, .image-label strong { display: block; }
+.image-label strong { font-family: Georgia, serif; font-size: 22px; letter-spacing: -.02em; }
+.image-stamp { position: absolute; right: -15px; bottom: 28px; width: 100px; height: 100px; border: 1px solid #f5dfd6; outline: 5px solid var(--red); border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #fff; background: var(--red); font-size: 8px; font-weight: bold; letter-spacing: .13em; transform: rotate(12deg); }
+.image-stamp strong { font-size: 25px; line-height: 1; }
+
+.ticker { background: var(--red); color: #fff; }
+.ticker-inner { min-height: 48px; display: flex; align-items: center; justify-content: space-between; gap: 15px; font-size: 9px; font-weight: bold; letter-spacing: .18em; }
+.ticker-star { font-size: 17px; color: #e6a19e; }
+
+.league-section { padding: 95px 0 100px; }
+.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 25px; margin-bottom: 33px; }
+.section-heading .eyebrow { margin-bottom: 16px; }
+.section-heading h2, .announcement-section h2 { margin: 0; font-size: clamp(38px, 4vw, 53px); font-weight: normal; letter-spacing: -.045em; line-height: 1.05; }
+.section-heading h2 span { color: var(--red); }
+.section-heading > p { margin: 0 0 4px; color: var(--muted); font-size: 13px; line-height: 1.7; }
+.league-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.panel { background: #fff; border: 1px solid var(--line); padding: 30px 32px; scroll-margin-top: 20px; }
+.panel-heading { display: flex; align-items: start; justify-content: space-between; padding-bottom: 25px; border-bottom: 1px solid var(--line); }
+.panel-kicker { color: var(--red); font-size: 9px; font-weight: bold; letter-spacing: .14em; margin-bottom: 10px; }
+.panel h3 { font-weight: normal; font-size: 28px; letter-spacing: -.03em; margin: 0; }
+.panel-icon { color: var(--red); font-size: 23px; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+thead { color: #a09891; font-size: 9px; letter-spacing: .12em; }
+th, td { padding: 16px 0; border-bottom: 1px solid #f0ece8; }
+thead th { padding: 15px 0 10px; font-weight: bold; }
+th:not(:first-child), td { text-align: center; width: 13%; }
+tbody th { font-size: 13px; }
+tbody td { color: #9c918a; font-size: 13px; }
+.team-number { margin-right: 15px; color: #c4b8af; font-size: 10px; }
+.panel-footnote { color: #958a83; font-size: 11px; margin: 20px 0 0; }
+.schedule-empty { min-height: 205px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px 0; }
+.calendar-icon { width: 43px; height: 42px; margin-bottom: 14px; border: 1px solid #dec8c4; color: var(--red); }
+.calendar-icon span { display: block; height: 9px; border-bottom: 1px solid #dec8c4; }
+.calendar-icon strong { font-size: 19px; line-height: 30px; }
+.schedule-empty h4 { font-size: 21px; font-weight: normal; margin-bottom: 8px; }
+.schedule-empty p { max-width: 285px; color: var(--muted); font-size: 12px; line-height: 1.7; margin: 0; }
+.schedule-location { border-top: 1px solid var(--line); padding-top: 20px; display: flex; justify-content: space-between; gap: 10px; align-items: center; }
+.schedule-location span { color: #a09891; font-size: 9px; font-weight: bold; letter-spacing: .1em; }
+.schedule-location strong { font-size: 11px; }
+
+.announcement-section { background: var(--red); color: #fff; padding: 76px 0 82px; }
+.announcement-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.eyebrow-light { color: #f0c8c0; }
+.announcement-section h2 em { color: #f4cfc5; }
+.announcement-copy { position: relative; padding-left: 38px; }
+.quote-mark { position: absolute; top: -18px; left: 0; font-family: Georgia, serif; color: #e7a29b; font-size: 65px; line-height: 1; }
+.announcement-copy > p { max-width: 475px; font-family: Georgia, serif; font-size: 20px; line-height: 1.6; }
+.signature { display: flex; align-items: center; gap: 12px; margin-top: 28px; }
+.signature-line { width: 28px; height: 1px; background: #e7a29b; }
+.signature strong, .signature div span { display: block; font-size: 9px; letter-spacing: .14em; }
+.signature div span { color: #efb9b1; margin-top: 6px; }
+footer { background: #fff; }
+.footer-inner { min-height: 90px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.footer-brand { font-family: Georgia, serif; font-size: 12px; font-weight: bold; text-decoration: none; }
+.footer-brand span { color: var(--red); }
+.footer-inner p, .back-top { margin: 0; color: #9b9088; font-size: 9px; font-weight: bold; letter-spacing: .12em; }
+.back-top { color: var(--red); text-decoration: none; }
+
+@media (max-width: 800px) {
+  .container { width: min(100% - 40px, 600px); }
+  .header-inner { min-height: 76px; flex-wrap: wrap; gap: 0; justify-content: space-between; padding: 14px 0; }
+  .header-location { display: none; }
+  nav { flex: 0 0 auto; gap: 18px; }
+  .hero { padding: 48px 0; }
+  .hero-grid { grid-template-columns: 1fr; gap: 35px; }
+  .hero-note { margin-top: 38px; }
+  .hero-image-wrap { margin-right: 15px; }
+  .ticker-inner { justify-content: center; flex-wrap: wrap; padding: 14px 0; line-height: 1.5; }
+  .league-section { padding: 65px 0; }
+  .league-grid { grid-template-columns: 1fr; }
+  .announcement-grid { grid-template-columns: 1fr; gap: 35px; }
+  .announcement-section { padding: 60px 0; }
+  .footer-inner { flex-wrap: wrap; padding: 25px 0; }
+}
+@media (max-width: 480px) {
+  .header-inner { justify-content: center; gap: 15px; }
+  nav { width: 100%; justify-content: center; }
+  h1 { font-size: 47px; }
+  .hero-actions { gap: 18px; }
+  .hero-note { flex-wrap: wrap; font-size: 8px; }
+  .section-heading { display: block; }
+  .section-heading > p { margin-top: 16px; }
+  .panel { padding: 25px 20px; }
+  .schedule-location { align-items: flex-start; flex-direction: column; }
+  .footer-inner { flex-direction: column; align-items: flex-start; }
+}
