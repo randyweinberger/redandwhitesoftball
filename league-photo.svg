@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 740" role="img" aria-labelledby="title">
+  <title id="title">A softball diamond beneath the Brooklyn Bridge</title>
+  <rect width="800" height="740" fill="#b63a37"/>
+  <circle cx="590" cy="155" r="90" fill="#eab6a1"/>
+  <path d="M0 360L150 240l95 74 105-126 112 172z" fill="#a52a2c"/>
+  <path d="M0 410h800v330H0z" fill="#892225"/>
+  <path d="M0 420h800v22H0z" fill="#f3d9c8"/>
+  <g fill="#f3d9c8">
+    <path d="M102 420V168h74v252h-17V187h-40v233zM624 420V168h74v252h-17V187h-40v233z"/>
+    <path d="M115 168l24-42 24 42h-16l-8-16-8 16zM637 168l24-42 24 42h-16l-8-16-8 16z"/>
+  </g>
+  <g fill="none" stroke="#f3d9c8" stroke-width="5">
+    <path d="M0 241c40 3 76-25 111-65M170 176c144 215 344 215 460 0M692 176c37 40 73 68 108 65"/>
+    <path d="M0 293h800M0 338h800M0 383h800" opacity=".55"/>
+    <path d="M220 246v174M270 291v129M320 319v101M370 334v86M420 338v82M470 330v90M520 310v110M570 278v142" opacity=".75"/>
+  </g>
+  <path d="M0 740V548l400-115 400 115v192z" fill="#a92e30"/>
+  <path d="M75 740l325-235 325 235z" fill="#d77e6d"/>
+  <path d="M195 740l205-149 205 149" fill="none" stroke="#f5ded0" stroke-width="5"/>
+  <path d="M389 589l11-8 11 8-11 8zM193 728l12-9 12 9-12 9zM583 728l12-9 12 9-12 9z" fill="#fff5e9"/>
+  <circle cx="400" cy="680" r="17" fill="#f3d9c8"/>
+  <path d="M0 740h800" stroke="#f3d9c8" stroke-width="8"/>
+</svg>
