@@ -79,12 +79,10 @@ tbody th { font-size: 13px; }
 tbody td { color: #9c918a; font-size: 13px; }
 .team-number { margin-right: 15px; color: #c4b8af; font-size: 10px; }
 .panel-footnote { color: #958a83; font-size: 11px; margin: 20px 0 0; }
-.schedule-empty { min-height: 205px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px 0; }
-.calendar-icon { width: 43px; height: 42px; margin-bottom: 14px; border: 1px solid #dec8c4; color: var(--red); }
-.calendar-icon span { display: block; height: 9px; border-bottom: 1px solid #dec8c4; }
-.calendar-icon strong { font-size: 19px; line-height: 30px; }
-.schedule-empty h4 { font-size: 21px; font-weight: normal; margin-bottom: 8px; }
-.schedule-empty p { max-width: 285px; color: var(--muted); font-size: 12px; line-height: 1.7; margin: 0; }
+.schedule-table { margin-bottom: 20px; }
+.schedule-table th:first-child { width: 60px; }
+.schedule-table th:not(:first-child), .schedule-table td { width: auto; text-align: left; }
+.schedule-table tbody th, .schedule-table tbody td { padding: 10px 0; }
 .schedule-location { border-top: 1px solid var(--line); padding-top: 20px; display: flex; justify-content: space-between; gap: 10px; align-items: center; }
 .schedule-location span { color: #a09891; font-size: 9px; font-weight: bold; letter-spacing: .1em; }
 .schedule-location strong { font-size: 11px; }
